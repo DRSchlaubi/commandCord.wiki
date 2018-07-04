@@ -13,6 +13,15 @@ There are 5 different types of [Permissions](https://github.com/DRSchlaubi/comma
 
 To use the permission feature you have to create a PermissionProvider
 
+### The Member object
+
+The Member objects is used to get the guildId and the userId of the user
+
+```Java
+member.getGuildId();
+member.getUserId();
+```
+
 ### Example permission provider
 You should define a message for each Permission type you use which get's the permissions from you permission storage(e.g an MySQL DB)
 ```Java
@@ -50,10 +59,5 @@ public class PermissionProvider implements me.schlaubi.commandcord.command.permi
     public boolean hasPermissionLevel(Member member, int i) {
         return false;
     }
-}```
-### The Member object
-The Member objects is used to get the guildId and the userId of the user
-```Java
-member.getGuildId();
-member.getUserId();
-```
+}
+
