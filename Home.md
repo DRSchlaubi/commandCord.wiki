@@ -5,3 +5,4 @@ Download the first beta release here: [https://github.com/DRSchlaubi/commandCord
 * [Events](https://github.com/DRSchlaubi/commandCord/wiki/Events)
 * [Permission handling](https://github.com/DRSchlaubi/commandCord/wiki/Permissions)
 * [Custom stuff](https://github.com/DRSchlaubi/commandCord/wiki/Custom-prefixes,-Blacklists-and-PreChecks)
+* [CommandManagerBuilder](https://github.com/DRSchlaubi/commandCord/wiki/How-to-build-a-commandManager-(Builder-options))
