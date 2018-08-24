@@ -1,4 +1,4 @@
-
+An example usage of the [`CommandManagerBuilder`](https://github.com/DRSchlaubi/commandCord/blob/master/src/main/java/me/schlaubi/commandcord/core/CommandManagerBuilder.java) can be found [here](https://github.com/DRSchlaubi/commandCord/blob/master/examples/src/main/java/me/schlaubi/commandcord/examples/jda/Main.java#L32)
 
 | Method        | Description   |  Object type | Optional |
 | ------------- |:-------------:| ------------:|----------:|
