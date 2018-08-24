@@ -13,24 +13,27 @@ public class TestCommand extends Command {
         return JDAResult(String.valueOf(jdaCommandEvent.getMessage().getJDA().getPing()));
     }
 
-}```
+}
+```
 To respond a message you need to return an [`Result`](https://github.com/DRSchlaubi/commandCord/blob/master/src/main/java/me/schlaubi/commandcord/command/result/Result.java)
 if you extend the JDACommand, JavacordCommand or Discord4JCommand class, you could easily use the send() methods of the command's super class. But if you use the Command class you need to create a instance of the JDAResult, JavacordResult or Discord4JResult yourself
 
 
 ## The Result class and it's implementations
 The Result class is basicly an object that let's commandCord save information about your message. A list of different implementations and constructors is below
-| Method         | Wrapper           | Constructor  | Command class | Sends a |
-| ------------- |:-------------:| :-----:|:-----:|----:|
-| send(MessageEmbed)     | JDA | JDAResult(MessageEmbed) | JDACommand| Embed
-| send(Message) (from MessageBuilder)      | JDA |   JDAResult(Message) |JDACommand| Whatever the MessageBuilder defines |
-| send(String) | JDA      |    JDAResult(String) | JDACommand | Plain text message |
-| send(EmbedBuilder) | JDA | JDAResult(EmbedBuilder)|JDACommand | Embed|
-| send(String) | Javacord | JavacordResult(String) | JavacordCommand | Plain text message |
-| send(EmbedBuilder) | Javacord | JavacordResult(EmbedBuilder)|JavacorcCommand | Embed |
-| send(String) | Discord4J | Discord4JResult(String)|Discord4JCommand |Plain text message |
-| send(EmbedObject) | Discord4J | Discord4JResult(EmbedObject) | Embed |
-| send(EmbedBuilder) | Discord4J | Discord4JResult(EmbedBuilder) | Embed |
+
+| Method             | Wrapper   | Constructor                   | Command class                       |
+|--------------------|-----------|-------------------------------|-------------------------------------|
+| send(MessageEmbed) | JDA       | JDAResult(MessageEmbed)       | Embed                               |
+| send(Message)      | JDA       | JDAResult(Message)            | Whatever the MessageBuilder defines |
+| send(String)       | JDA       | JDAResult(String)             | Plain text message                  |
+| send(EmbedBuilder) | JDA       | JDAResult(EmbedBuilder)       | Embed                               |
+| send(String)       | Javacord  | JavacordResult(String)        | Plain text message                  |
+| send(EmbedBuilder) | Javacord  | JavacordResult(EmbedBuilder)  | Embed                               |
+| send(String)       | Discord4J | Discord4JResult(String)       | Plain text message                  |
+| send(EmbedObject)  | Discord4J | Discord4JResult(EmbedObject)  | Embed                               |
+| send(EmbedBuilder) | Discord4J | Discord4JResult(EmbedBuilder) | Embed                               |
+
 
 ## Subcomands
 Sub commands are commands like `!ban permanent @User` so you can easily specify a different Usage, Permission, etc. that from the main command.
