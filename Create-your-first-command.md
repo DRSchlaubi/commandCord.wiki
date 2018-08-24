@@ -1,5 +1,8 @@
+## Adding the dependency
 Before you start you need to add the library. You can found the releases [here](https://github.com/DRSchlaubi/commandCord/releases)
+## Building a CommandManager
 After that you need to build the CommandManager. You can find a tutorial [here](https://github.com/DRSchlaubi/commandCord/wiki/How-to-build-a-commandManager-(Builder-options))
+## Create your first command
 To create your first command you simply need to extend the [`Command`](https://github.com/DRSchlaubi/commandCord/blob/master/src/main/java/me/schlaubi/commandcord/command/handlers/Command.java) class in the class where the command is made.
 
 After that you need to create a constructor and a run method this can look like this
