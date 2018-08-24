@@ -13,6 +13,7 @@
 | authorIsAdmin() | Defines if botowner can execute every command und every guild | boolean | Yes|
 | deleteInvokeMessages() | Defines if user message should be deleted after a command got parsed | boolean | Yes|
 | deleteCommandMessages() | Defines the time after that the bot's command response should get deleted | Integer | Yes |
-| enableMultiThreading() | Run every command in a new Thread | boolean | No|
+| enableMultiThreading() | Run every command in a new Thread | boolean | No |
+| enableTyping() | Enables the ... is typing in front of every command | boolean | no
 
 
