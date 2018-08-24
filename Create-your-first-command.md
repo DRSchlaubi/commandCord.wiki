@@ -53,7 +53,7 @@ private class SubCommand extends me.schlaubi.commandcord.command.handlers.SubCom
     }
 ```
 To register a sub command just add a registerSubCommand() call into the main command's constructor
-```
+```Java
 public TestCommand() {
         super(new String[] {"ping"}, CommandType.GENERAL, Permissions.everyone(), "PONG!", "[]");
         registerSubCommand(new SubCommand());
