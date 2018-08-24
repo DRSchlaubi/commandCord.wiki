@@ -20,6 +20,7 @@ public class TestCommand extends Command {
 
 }
 ```
+### If you are using the generic Command class you should cast the CommandEvent into an JDACommandEvent, JavacordCommandEvent or an Discord4JCommandEvent
 To respond a message you need to return an [`Result`](https://github.com/DRSchlaubi/commandCord/blob/master/src/main/java/me/schlaubi/commandcord/command/result/Result.java)
 if you extend the JDACommand, JavacordCommand or Discord4JCommand class, you could easily use the send() methods of the command's super class. But if you use the Command class you need to create a instance of the JDAResult, JavacordResult or Discord4JResult yourself
 
